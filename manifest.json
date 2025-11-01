@@ -1,0 +1,33 @@
+{
+  "name": "Štípačka AI",
+  "short_name": "Štípačka",
+  "lang": "cs",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f5f7",
+  "theme_color": "#007aff",
+  "description": "Chytrá docházková aplikace s výpočtem čisté mzdy, dovolené a svátků. Funguje offline.",
+  "icons": [
+    {
+      "src": "icon-light.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable",
+      "media": "(prefers-color-scheme: light)"
+    },
+    {
+      "src": "icon-dark.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable",
+      "media": "(prefers-color-scheme: dark)"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
